@@ -40,5 +40,5 @@ Atlassian runs Rovo under its own terms. The agent never gets the pictures thems
 
 ## Questions
 
-Open an issue at https://github.com/chuckabox/get-the-picture-help/issues. Issues are public, so please don't put private
+Open an issue at https://github.com/chuckabox/Get-The-Picture-help/issues. Issues are public, so please don't put private
 information from a ticket in one.
